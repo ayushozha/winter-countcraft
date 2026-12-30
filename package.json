@@ -1,0 +1,17 @@
+{
+  "name": "winter-countcraft",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Find out how a lineup changes its swing decisions with two strikes and build thirty pregame features from pitch data.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/countcraft/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/countcraft/engine.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py countcraft"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
